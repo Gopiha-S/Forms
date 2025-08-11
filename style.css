@@ -1,0 +1,51 @@
+.container{
+    height:550px;
+    width:500px;
+    border:2px solid black;
+    display:flex;
+}
+img{
+    height:550px;
+    width:250px;
+    opacity:0.7;
+}
+.regform{
+    height:550px;
+    width: 300px;
+    /* border: 2px solid burlywoods; */
+    padding-left: 10px;
+    background-color: rgba(111, 0, 255, 0.616);
+}
+h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+}
+#s,#u{
+     color:orangered;
+}
+#g,#p{
+    color:green;
+}
+.ipt{
+    height:20px;
+    width:200px;
+    margin-top: 10px;
+    border:2px solid gray;
+    border-color: transparent transparent black transparent;
+}
+a{
+    text-decoration: none;
+    color: bisque;
+    font-weight: bolder;
+}
+#btn1{
+    height: 20px;
+    width: 100px;
+    background:pink;
+    border: 2px solid black;
+}
+#btn2{
+    padding-top: 5px;
+    padding-top: 5px;
+}
